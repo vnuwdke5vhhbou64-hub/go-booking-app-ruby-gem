@@ -1,0 +1,5 @@
+#!/usr/bin/env ruby
+require 'bundler/setup'
+require 'atlas_booking'
+puts 'AtlasBooking console loaded.'
+require 'irb'; IRB.start
